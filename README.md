@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2256-minimum-average-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/0209-minimum-size-subarray-sum) |
+| [2256-minimum-average-difference](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2256-minimum-average-difference) |
 ## Math
 |  |
 | ------- |
