@@ -248,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2301-match-substring-after-replacement) |
+## Database
+|  |
+| ------- |
+| [0182-duplicate-emails](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/0182-duplicate-emails) |
 <!---LeetCode Topics End-->
