@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/0076-minimum-window-substring) |
 | [1202-smallest-string-with-swaps](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3934-smallest-unique-subarray](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/3934-smallest-unique-subarray) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
