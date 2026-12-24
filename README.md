@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -303,4 +304,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Tanuj-1/DSA-tracking-repo/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
